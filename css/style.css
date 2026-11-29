@@ -289,6 +289,127 @@ footer {
 
 
 
+
+.container-contact {
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   padding: 4rem 1.5rem;
+   background-color: #faf6f3; /* Fondo crema cálido y suave */
+}
+
+.container-contact h2 {
+   color: #2c2623;
+   font-size: 2rem;
+   font-weight: 400;
+   letter-spacing: 2px;
+   text-transform: uppercase;
+   margin-bottom: 2rem;
+   padding: 0;
+}
+
+/* Tarjeta blanca centrada del formulario */
+.container-contact form {
+   width: 100%;
+   max-width: 520px;
+   background-color: #ffffff;
+   padding: 2.5rem 2.2rem;
+   border-radius: 12px;
+   border: 1px solid #ece3dd;
+   box-shadow: 0 10px 30px rgba(44, 38, 35, 0.05);
+   text-align: left;
+}
+
+/* Quita el borde gris predeterminado del fieldset */
+.container-contact fieldset {
+   border: none;
+   padding: 0;
+   margin: 0;
+   display: flex;
+   flex-direction: column;
+   gap: 1.25rem;
+}
+
+/* Subtítulo superior (legend) */
+.container-contact legend {
+   font-size: 0.95rem;
+   color: #8c7a70;
+   letter-spacing: 1px;
+   margin-bottom: 1.5rem;
+   width: 100%;
+   text-align: center;
+   border-bottom: 1px solid #f0e7e2;
+   padding-bottom: 0.75rem;
+}
+
+/* Contenedores de cada campo */
+.container-contact form div {
+   display: flex;
+   flex-direction: column;
+   gap: 0.45rem;
+}
+
+/* Etiquetas (Nombre, Email, Mensaje) */
+.container-contact label {
+   font-size: 0.85rem;
+   font-weight: 700;
+   color: #4a403a;
+   letter-spacing: 0.5px;
+}
+
+/* Campos de texto y área de mensaje */
+.container-contact input,
+.container-contact textarea {
+   width: 100%;
+   padding: 0.8rem 1rem;
+   font-size: 0.95rem;
+   font-family: var(--family-font);
+   color: #2c2623;
+   background-color: #fcfbfa;
+   border: 1px solid #dcd0c8;
+   border-radius: 8px;
+   outline: none;
+   transition: border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.container-contact textarea {
+   min-height: 120px;
+   resize: vertical;
+}
+
+/* Efecto suave al seleccionar un campo */
+.container-contact input:focus,
+.container-contact textarea:focus {
+   background-color: #ffffff;
+   border-color: #c58b7e; /* Tono palo de rosa / terracota suave */
+   box-shadow: 0 0 0 3px rgba(197, 139, 126, 0.15);
+}
+
+/* Botón Enviar */
+.container-contact button[type="submit"] {
+   margin-top: 0.5rem;
+   padding: 0.9rem 2rem;
+   width: 100%;
+   background-color: #c58b7e;
+   color: #ffffff;
+   font-family: var(--family-font);
+   font-size: 0.95rem;
+   font-weight: 700;
+   letter-spacing: 1.5px;
+   text-transform: uppercase;
+   border: none;
+   border-radius: 8px;
+   cursor: pointer;
+   transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.container-contact button[type="submit"]:hover {
+   background-color: #b07467;
+   transform: translateY(-2px);
+}
+
+
+
 @media screen and (max-width: 760px) {
    header {
       flex-direction: column;
