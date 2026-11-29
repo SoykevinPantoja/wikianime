@@ -1,0 +1,1 @@
+Modifique el proyecto y tome como base la web realizada hecha en clases debido a que no entendí muy bien la parte final del curso, sin embargo me comprometo a volver a ver el curso, por lo menos la parte final y aprender y prepararme para la próxima parte. 
