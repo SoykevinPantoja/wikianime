@@ -1,0 +1,458 @@
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Ancizar Sans", sans-serif;
+}
+body {
+    background-color: #fff;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    background-color: #fff5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 85px;
+    padding: 5px 5%;
+}
+
+.header .logo {
+    cursor: pointer;
+}
+
+.header .logo img{
+    height: 50px;
+    border-radius: 5%;
+    transition: all 0.3s;
+}
+
+.header .logo img:hover {
+    transform: scale(1.5);
+}
+
+.header .nav_links {
+    list-style: none;
+}
+
+.header .nav_links li{
+    display: inline-block;
+    padding: 0 5px;
+    transition: all 0.2s;
+
+}
+
+.header .nav_links li:hover {
+    transform: scale(1.1);
+}
+
+.header .nav_links a{
+    font-weight: bold;
+    color: #000;
+    text-decoration: none;
+}
+
+.header .nav_links li a:hover {
+    color: #F64;
+    text-shadow: 1px 1px 3px #0003;
+    
+}
+
+.header .button button {
+    font-weight: bold;
+    color: #000;
+    padding: 6px 25px;
+    background: #F64;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+header .button button:hover{
+    background-color: #fff;
+    transform: scale(1.1);
+} 
+
+
+
+.hero {
+    min-height: 100vh;
+    background: url("image/gonface.jpeg") center / cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero_content {
+    text-align: center;
+    color: #fff;
+    text-shadow: 2px 2px 5px #000;
+    
+}
+
+.hero_content h2 {
+    font-size: 4rem;
+    margin-bottom: 15px;
+}
+
+.hero_content h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;    
+}
+
+.hero .hero_content .button button { 
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: #000;
+    padding: 10px 25px;
+    background: #F64;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+.hero .button button:hover{
+    background-color: #fff;
+    transform: scale(1.2);
+} 
+
+.section_story {
+    min-height: 100vh;
+    background: url("image/killuaface.png") left / cover;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+.section_content {
+    width: 50%;
+    text-align: left;
+    color: #000;
+    text-shadow: 2px 2px 5px #48b;  
+}
+
+.section_content h2 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.section_content p {
+    font-size: 1rem;
+    margin-bottom: 15px;    
+}
+
+
+.card_container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 100px;
+}
+
+.card {
+    width: 325px;
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 2px 2px 5px #0005;
+    margin: 20px;
+    transition: all 0.3s ease;
+    
+}
+
+.card:hover {
+    width: 325px;
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 2px 2px 10px #000d;
+    margin: 20px;
+    transform: scale(1.1);
+}
+.card img {
+    width: 100%;
+    height: auto;
+
+}
+
+
+.card_content {
+    padding: 16px;
+    text-align: center;
+}
+
+.card_content h3 {
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+
+.card_content p {
+    color: #000;
+    font-size: 1rem;
+    line-height: 1.3;
+}
+
+.card_content .card_button {
+    display: inline-block;
+    font-weight: bold;
+    text-decoration: none;
+    color: #000;
+    padding: 6px 25px;
+    background: #F64;
+    border-radius: 25px;
+    margin-top: 16px;
+    border: 1px solid #000;
+    
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.card_content .card_button:hover{
+    background-color: #fff;
+    transform: scale(1.1);
+} 
+
+
+.video_container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    margin-bottom: 50px;
+    height: 80vh;
+}
+
+.card_video {
+    width: 80%;
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0px 2px 4px #0002;
+    margin: 20px;
+}
+
+video {
+    width: 100%;
+    height: auto;
+}
+
+.section_reseñas {
+    background: url(image/gonpatter.png) center / contain fixed;
+}
+
+.grilla_container {
+    display: grid;
+    place-items: center;
+    grid-template-rows: 1fr 1fr 1fr;
+}
+
+.grilla_container .grilla_item_ku {
+    grid-row: 3 / 4;    
+}
+
+.grilla_container .grilla_item_ne {
+    grid-row: 2 / 3 ;
+}
+
+.grilla_container .grilla_item_ch {
+    grid-row: 1 / 2;
+}
+
+    .card_reseñas {
+        width: 22rem;
+        height: 12rem;
+        background-color: #FFA07A;
+        border-radius: 8px;
+        overflow: hidden;
+        margin: 1.5rem;
+        box-shadow: 0px 0px 35px #0006;
+        transition: all 0.3s ease;
+}
+
+.card_reseñas:hover {
+    width: 22rem;
+    height: 12rem;
+    background-color: #fff;
+    overflow: hidden;
+    margin: 20px;
+    box-shadow: 3px 3px 10px #000d;
+    transform: scale(1.1);
+}
+
+.card_content_reseñas h3, p {
+    margin: 6px;
+    padding: 5px;
+}
+
+.card_content_reseñas .card_button {
+    display: inline-block;
+    font-weight: bold;
+    text-decoration: none;
+    color: #000;
+    padding: 6px 25px;
+    background: #F64;
+    border-radius: 25px;
+    margin: 16px;
+    border: 1px solid #000;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.card_content_reseñas .card_button:hover{
+    background-color: #fff;
+    transform: scale(1.1);
+} 
+
+.grilla_container_contact {
+    display: grid;
+    place-items: center;
+    grid-template-columns:  1fr 1fr;
+}
+
+.grilla_container_form .grilla_item_form {
+    grid-column: 1 / 2;
+}
+
+.grilla_container_form .grilla_item_location {
+    grid-column: 2 / 3;
+}
+
+
+.form_item {
+    background-color: #FFA07A;
+    width: 40vw;
+    padding: 20px 0;
+    max-width: 500px;
+    margin: auto;
+    box-shadow: 0px 0px 35px #0006;
+    margin-top: 50px; 
+    border-radius: 8px;
+}
+
+.form_item h2 {
+    text-align: center;
+    margin: 0;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    font-weight: 200;
+    font-size: 2rem;
+    padding: 10px;
+}
+
+.form_input {
+    padding: 6px 20px;
+}
+input, textarea {
+    width: 100%;
+    padding: 6px 12px;
+    border: none;
+    border:  1px solid #666;
+    box-shadow: 0px 0px 15px #0002;
+    border-radius: 4px;
+}
+
+textarea {
+    min-width: 100%;
+    resize: none;
+    min-height: 100px;
+    max-height: 200px;
+    font-family: "Ancizar Sans", sans-serif;
+}
+
+.form_button {
+    font-weight: bold;
+    color: #000;
+    padding: 6px 25px;
+    background: #fff;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.form_button:hover {
+    font-weight: bold;
+    color: #000;
+    padding: 6px 25px;
+    background: #fff;
+    border-radius: 25px;
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+
+.location {
+    background-color: #FFA07A;
+    width: 40vw;
+    padding: 0.5rem;
+    border: 1px solid #555;
+    color: #000;
+    border-radius: 8px;
+    box-shadow: 0px 0px 35px #0006;
+    max-width: 500px;
+    margin: auto;
+    margin-top: 50px;
+    
+    
+}
+
+.location iframe {
+    border-radius: 5px;
+    width: 100%;
+   
+}
+
+
+.footer_container {
+    background-color: #fff5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer_p {
+    display: inline-block;
+    justify-content: center;
+    width: 100%;
+}
+
+.footer_icons {
+    display: inline-block;
+    justify-content: center;
+    width: 100%;
+    
+}
+
+.fa-instagram, .fa-twitter, .fa-spotify {
+    font-size: 2rem;
+    color: #000;
+    margin: 5px;
+    padding: 10px;
+    transition: all 0.2s ease;
+}
+
+.fa-instagram:hover, .fa-twitter:hover, .fa-spotify:hover {
+    color: #FFA07A;
+    transform: scale(1.2);
+}
+footer {
+    padding: 5%;
+    color: #000;
+    font-weight: bold;
+    text-align: center;
+    
+}
+
+footer a {
+    color: #FFA07A;
+    text-decoration: none;
+    text-shadow: 0px 0px 1px #000;
+}
+
